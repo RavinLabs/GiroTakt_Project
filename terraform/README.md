@@ -1,6 +1,6 @@
 # GiroTakt GmbH — Free-Tier Terraform IaC (Task 2)
 
-This folder contains the Infrastructure as Code (IaC) baseline for **DLBPAWSCLAD – Task 2 (Financial Transaction Platform)**.
+This folder contains the Infrastructure as Code (IaC) baseline for the **GiroTakt AWS Financial Transaction Platform**.
 
 ## Quick Start
 

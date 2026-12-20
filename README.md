@@ -55,3 +55,13 @@ terraform destroy
 ## Security Hygiene
 
 No real credentials, `terraform.tfvars`, state files, build ZIPs, or live bank/PAN data are stored in this repository. All test payloads are synthetic.
+
+## Documentation & Governance
+
+- [Architecture & C4 Design](docs/architecture.md)
+- [PoC Deployment Guide & Screenshots](docs/deployment-guide.md)
+- [Docs & Figures Index](docs/README.md)
+- [Security Policy](SECURITY.md)
+- [Contributing Guidelines](CONTRIBUTING.md)
+- [Changelog](CHANGELOG.md)
+- [MIT License](LICENSE)

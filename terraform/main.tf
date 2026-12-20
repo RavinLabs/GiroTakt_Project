@@ -1,6 +1,6 @@
 # =============================================================================
 # GiroTakt GmbH — Task 2 Secure Financial Transaction Platform (PoC)
-# Free-Tier Safe Terraform Template (DLBPAWSCLAD)
+# Free-Tier Safe Terraform Template
 # =============================================================================
 
 data "aws_caller_identity" "current" {}
