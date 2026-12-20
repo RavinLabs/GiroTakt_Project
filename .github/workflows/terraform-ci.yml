@@ -1,4 +1,4 @@
-﻿name: Terraform Quality & Security CI
+name: Terraform Quality & Security CI
 
 on:
   push:
@@ -22,7 +22,7 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Setup Terraform
         uses: hashicorp/setup-terraform@v3
