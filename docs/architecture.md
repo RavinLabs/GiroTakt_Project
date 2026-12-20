@@ -5,6 +5,16 @@
 
 ---
 
+## 0. Payment Flow, Shared Responsibility & Delivery Plan
+
+![Transaction Flow](figures/fig1_transaction_flow.png)
+
+![Shared Responsibility Model](figures/fig2_shared_responsibility.png)
+
+![12-Week Delivery Gantt Chart](figures/fig3_gantt_12weeks.png)
+
+---
+
 ## 1. C4 Level 1 — System Context Diagram
 
 ```mermaid
@@ -24,6 +34,8 @@ flowchart TB
 ```
 
 ---
+
+![C4 Level 1 System Context](figures/fig4_c4_context.png)
 
 ## 2. C4 Level 2 — Container & Secure AWS VPC Architecture Diagram
 
@@ -99,6 +111,10 @@ flowchart TB
 ```
 
 ---
+
+![C4 Level 2 AWS VPC Architecture](figures/fig5_c4_vpc_architecture.png)
+
+![Mermaid C4 Level 2 VPC Flowchart (Transparent PNG)](figures/fig5b_mermaid_vpc_transparent.png)
 
 ## 3. AWS Organizations Multi-Account Blueprint (Target Production)
 

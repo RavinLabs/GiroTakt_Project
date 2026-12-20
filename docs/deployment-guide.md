@@ -89,3 +89,35 @@ To earn top marks for **Creativity (15%)** and **Security (25%)**:
    > 📸 **Screenshot 14:** Terminal showing `terraform destroy` completed cleanly (proves cost-discipline & reproducibility!).
 
 > **Important cost note:** A customer-managed KMS key is billed at ~\$1/month **prorated per hour** while active, and enters a 7-day deletion window on `terraform destroy` (no billing during deletion wait). Keep your live run short (hours/days, not all 3 months) so the real invoice stays only a few cents!
+
+---
+
+## Verified Live Evidence & Screenshots (eu-north-1)
+
+### Empirical Lambda Smoke-Test Performance
+![Empirical Lambda Performance](figures/fig6_lambda_performance.png)
+
+### Networking & Firewall
+| Live VPC Resource Map (3 Tiers, 2 AZs) | Security Groups Inventory |
+|---|---|
+| ![VPC Resource Map](../evidence/screenshots/Screenshot%202026-12-19%20115840.png) | ![Security Groups](../evidence/screenshots/Screenshot%202026-12-19%20120412.png) |
+
+![sg-app Inbound Rules (TCP 8080 only, no SSH 22)](../evidence/screenshots/Screenshot%202026-12-19%20120644.png)
+
+### Encryption, Storage & Auditability
+| AWS KMS CMK & Key Policy | Multi-Region CloudTrail |
+|---|---|
+| ![KMS CMK](../evidence/screenshots/Screenshot%202026-12-19%20121223.png) | ![CloudTrail](../evidence/screenshots/Screenshot%202026-12-19%20122143.png) |
+
+| S3 TX-1001.json (SSE-KMS, Versioned) | S3 TX-1002.json (REVIEW, SSE-KMS) |
+|---|---|
+| ![TX-1001](../evidence/screenshots/Screenshot%202026-12-19%20121728.png) | ![TX-1002](../evidence/screenshots/Screenshot%202026-12-19%20121922.png) |
+
+### Compute, Logging & Alerting
+| Lambda Code & Runtime (Python 3.12) | CloudWatch Alarm (OK State) |
+|---|---|
+| ![Lambda](../evidence/screenshots/Screenshot%202026-12-19%20134659.png) | ![CW Alarm](../evidence/screenshots/Screenshot%202026-12-19%20134952.png) |
+
+| KMS-Encrypted CloudWatch Log Group | Live Smoke-Test Log Events |
+|---|---|
+| ![CW Log Group](../evidence/screenshots/Screenshot%202026-12-19%20122631.png) | ![CW Log Events](../evidence/screenshots/Screenshot%202026-12-19%20122513.png) |
