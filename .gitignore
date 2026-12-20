@@ -1,0 +1,24 @@
+﻿# Terraform local state, cache, plans & secrets
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfvars
+!terraform.tfvars.example
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+
+# Packaged Lambda build artifacts
+terraform/lambda/*.zip
+
+# OS / Editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+evidence/*.zip

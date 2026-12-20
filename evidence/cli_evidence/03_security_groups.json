@@ -1,0 +1,242 @@
+{
+    "SecurityGroups": [
+        {
+            "GroupId": "sg-018b36d5337d500cb",
+            "IpPermissionsEgress": [
+                {
+                    "IpProtocol": "tcp",
+                    "FromPort": 8080,
+                    "ToPort": 8080,
+                    "UserIdGroupPairs": [],
+                    "IpRanges": [
+                        {
+                            "Description": "Forward to internal VPC only",
+                            "CidrIp": "10.0.0.0/16"
+                        }
+                    ],
+                    "Ipv6Ranges": [],
+                    "PrefixListIds": []
+                }
+            ],
+            "Tags": [
+                {
+                    "Key": "Project",
+                    "Value": "girotakt"
+                },
+                {
+                    "Key": "CostCenter",
+                    "Value": "FreeTier-PoC"
+                },
+                {
+                    "Key": "Name",
+                    "Value": "girotakt-poc-sg-alb"
+                },
+                {
+                    "Key": "ManagedBy",
+                    "Value": "Terraform"
+                },
+                {
+                    "Key": "Compliance",
+                    "Value": "PCI-DSS-PoC"
+                },
+                {
+                    "Key": "Environment",
+                    "Value": "poc"
+                }
+            ],
+            "VpcId": "vpc-01e7161e860165364",
+            "SecurityGroupArn": "arn:aws:ec2:eu-north-1:521831014238:security-group/sg-018b36d5337d500cb",
+            "OwnerId": "521831014238",
+            "GroupName": "girotakt-poc-sg-alb",
+            "Description": "Allow HTTPS inbound only to edge load balancer",
+            "IpPermissions": [
+                {
+                    "IpProtocol": "tcp",
+                    "FromPort": 443,
+                    "ToPort": 443,
+                    "UserIdGroupPairs": [],
+                    "IpRanges": [
+                        {
+                            "Description": "HTTPS TLS 1.2/1.3",
+                            "CidrIp": "0.0.0.0/0"
+                        }
+                    ],
+                    "Ipv6Ranges": [],
+                    "PrefixListIds": []
+                }
+            ]
+        },
+        {
+            "GroupId": "sg-0fddef1ba44f923a5",
+            "IpPermissionsEgress": [
+                {
+                    "IpProtocol": "tcp",
+                    "FromPort": 5432,
+                    "ToPort": 5432,
+                    "UserIdGroupPairs": [],
+                    "IpRanges": [
+                        {
+                            "Description": "PostgreSQL to data tier",
+                            "CidrIp": "10.0.22.0/24"
+                        },
+                        {
+                            "Description": "PostgreSQL to data tier",
+                            "CidrIp": "10.0.21.0/24"
+                        }
+                    ],
+                    "Ipv6Ranges": [],
+                    "PrefixListIds": []
+                },
+                {
+                    "IpProtocol": "tcp",
+                    "FromPort": 443,
+                    "ToPort": 443,
+                    "UserIdGroupPairs": [],
+                    "IpRanges": [
+                        {
+                            "Description": "Outbound HTTPS (AWS APIs/endpoints)",
+                            "CidrIp": "0.0.0.0/0"
+                        }
+                    ],
+                    "Ipv6Ranges": [],
+                    "PrefixListIds": []
+                }
+            ],
+            "Tags": [
+                {
+                    "Key": "Compliance",
+                    "Value": "PCI-DSS-PoC"
+                },
+                {
+                    "Key": "Name",
+                    "Value": "girotakt-poc-sg-app"
+                },
+                {
+                    "Key": "Project",
+                    "Value": "girotakt"
+                },
+                {
+                    "Key": "ManagedBy",
+                    "Value": "Terraform"
+                },
+                {
+                    "Key": "CostCenter",
+                    "Value": "FreeTier-PoC"
+                },
+                {
+                    "Key": "Environment",
+                    "Value": "poc"
+                }
+            ],
+            "VpcId": "vpc-01e7161e860165364",
+            "SecurityGroupArn": "arn:aws:ec2:eu-north-1:521831014238:security-group/sg-0fddef1ba44f923a5",
+            "OwnerId": "521831014238",
+            "GroupName": "girotakt-poc-sg-app",
+            "Description": "Allow traffic from ALB SG only; no public SSH",
+            "IpPermissions": [
+                {
+                    "IpProtocol": "tcp",
+                    "FromPort": 8080,
+                    "ToPort": 8080,
+                    "UserIdGroupPairs": [
+                        {
+                            "Description": "App port from ALB SG",
+                            "UserId": "521831014238",
+                            "GroupId": "sg-018b36d5337d500cb"
+                        }
+                    ],
+                    "IpRanges": [],
+                    "Ipv6Ranges": [],
+                    "PrefixListIds": []
+                }
+            ]
+        },
+        {
+            "GroupId": "sg-03aae52271ead1b2c",
+            "IpPermissionsEgress": [
+                {
+                    "IpProtocol": "-1",
+                    "UserIdGroupPairs": [],
+                    "IpRanges": [
+                        {
+                            "CidrIp": "0.0.0.0/0"
+                        }
+                    ],
+                    "Ipv6Ranges": [],
+                    "PrefixListIds": []
+                }
+            ],
+            "VpcId": "vpc-01e7161e860165364",
+            "SecurityGroupArn": "arn:aws:ec2:eu-north-1:521831014238:security-group/sg-03aae52271ead1b2c",
+            "OwnerId": "521831014238",
+            "GroupName": "default",
+            "Description": "default VPC security group",
+            "IpPermissions": [
+                {
+                    "IpProtocol": "-1",
+                    "UserIdGroupPairs": [
+                        {
+                            "UserId": "521831014238",
+                            "GroupId": "sg-03aae52271ead1b2c"
+                        }
+                    ],
+                    "IpRanges": [],
+                    "Ipv6Ranges": [],
+                    "PrefixListIds": []
+                }
+            ]
+        },
+        {
+            "GroupId": "sg-050183e98c21e3fe1",
+            "IpPermissionsEgress": [],
+            "Tags": [
+                {
+                    "Key": "Name",
+                    "Value": "girotakt-poc-sg-db"
+                },
+                {
+                    "Key": "Project",
+                    "Value": "girotakt"
+                },
+                {
+                    "Key": "Environment",
+                    "Value": "poc"
+                },
+                {
+                    "Key": "Compliance",
+                    "Value": "PCI-DSS-PoC"
+                },
+                {
+                    "Key": "ManagedBy",
+                    "Value": "Terraform"
+                },
+                {
+                    "Key": "CostCenter",
+                    "Value": "FreeTier-PoC"
+                }
+            ],
+            "VpcId": "vpc-01e7161e860165364",
+            "SecurityGroupArn": "arn:aws:ec2:eu-north-1:521831014238:security-group/sg-050183e98c21e3fe1",
+            "OwnerId": "521831014238",
+            "GroupName": "girotakt-poc-sg-db",
+            "Description": "Allow PostgreSQL strictly from App SG",
+            "IpPermissions": [
+                {
+                    "IpProtocol": "tcp",
+                    "FromPort": 5432,
+                    "ToPort": 5432,
+                    "UserIdGroupPairs": [
+                        {
+                            "Description": "PostgreSQL from App SG only",
+                            "UserId": "521831014238",
+                            "GroupId": "sg-0fddef1ba44f923a5"
+                        }
+                    ],
+                    "IpRanges": [],
+                    "Ipv6Ranges": [],
+                    "PrefixListIds": []
+                }
+            ]
+        }
+    ]
+}

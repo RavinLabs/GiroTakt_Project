@@ -1,0 +1,11 @@
+{
+  "tx_id": "TX-1001",
+  "timestamp_utc": "2026-12-19T10:50:32.161386+00:00",
+  "amount": "49.90",
+  "currency": "EUR",
+  "sender_masked": "******************3000",
+  "receiver_masked": "******************9890",
+  "risk_flag": "LOW",
+  "status": "VALIDATED",
+  "request_id": "aa57f21e-381c-4959-92d8-b825a0ecdc72"
+}

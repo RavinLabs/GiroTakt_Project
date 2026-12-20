@@ -1,0 +1,44 @@
+# This AWS SAM template has been generated from your function's configuration.
+# If your function has one or more triggers, note that the AWS resources
+# associated with these triggers aren't fully specified in this template and
+# include placeholder values. Open this template in your favorite IDE and modify
+# it to specify a serverless application with other AWS resources.
+AWSTemplateFormatVersion: '2010-09-09'
+Transform: AWS::Serverless-2016-10-31
+Description: An AWS Serverless Application Model (SAM) template describing your function.
+Resources:
+  girotaktpoctxprocessor:
+    Type: AWS::Serverless::Function
+    Properties:
+      Architectures:
+        - x86_64
+      CodeUri: ./src
+      Description: GiroTakt PoC mock A2A transaction validator and encrypted S3 auditor
+      Environment:
+        Variables:
+          AUDIT_BUCKET: girotakt-poc-audit-logs-521831014238
+      EphemeralStorage:
+        Size: 512
+      Handler: transaction_processor.lambda_handler
+      KmsKeyArn: >-
+        arn:aws:kms:eu-north-1:521831014238:key/79cfcd2c-1c4d-46cc-a1fb-eb0cdc090e4b
+      LoggingConfig:
+        LogFormat: Text
+        LogGroup: /aws/lambda/girotakt-poc-tx-processor
+      MemorySize: 128
+      PackageType: Zip
+      RecursiveLoop: Terminate
+      Runtime: python3.12
+      RuntimeManagementConfig:
+        UpdateRuntimeOn: Auto
+      SnapStart:
+        ApplyOn: None
+      Tags:
+        Compliance: PCI-DSS-PoC
+        CostCenter: FreeTier-PoC
+        Environment: poc
+        ManagedBy: Terraform
+        Project: girotakt
+      Timeout: 10
+      Tracing: PassThrough
+      Role: arn:aws:iam::521831014238:role/girotakt-poc-lambda-tx-role

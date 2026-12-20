@@ -1,0 +1,340 @@
+{
+    "Subnets": [
+        {
+            "AvailabilityZoneId": "eun1-az1",
+            "MapCustomerOwnedIpOnLaunch": false,
+            "OwnerId": "521831014238",
+            "AssignIpv6AddressOnCreation": false,
+            "Ipv6CidrBlockAssociationSet": [],
+            "Tags": [
+                {
+                    "Key": "Project",
+                    "Value": "girotakt"
+                },
+                {
+                    "Key": "Tier",
+                    "Value": "public"
+                },
+                {
+                    "Key": "Environment",
+                    "Value": "poc"
+                },
+                {
+                    "Key": "Compliance",
+                    "Value": "PCI-DSS-PoC"
+                },
+                {
+                    "Key": "Name",
+                    "Value": "girotakt-poc-public-a"
+                },
+                {
+                    "Key": "CostCenter",
+                    "Value": "FreeTier-PoC"
+                },
+                {
+                    "Key": "ManagedBy",
+                    "Value": "Terraform"
+                }
+            ],
+            "SubnetArn": "arn:aws:ec2:eu-north-1:521831014238:subnet/subnet-0edb5d6def1971e61",
+            "EnableDns64": false,
+            "Ipv6Native": false,
+            "PrivateDnsNameOptionsOnLaunch": {
+                "HostnameType": "ip-name",
+                "EnableResourceNameDnsARecord": false,
+                "EnableResourceNameDnsAAAARecord": false
+            },
+            "BlockPublicAccessStates": {
+                "InternetGatewayBlockMode": "off"
+            },
+            "SubnetId": "subnet-0edb5d6def1971e61",
+            "State": "available",
+            "VpcId": "vpc-01e7161e860165364",
+            "CidrBlock": "10.0.1.0/24",
+            "AvailableIpAddressCount": 251,
+            "AvailabilityZone": "eu-north-1a",
+            "DefaultForAz": false,
+            "MapPublicIpOnLaunch": false
+        },
+        {
+            "AvailabilityZoneId": "eun1-az1",
+            "MapCustomerOwnedIpOnLaunch": false,
+            "OwnerId": "521831014238",
+            "AssignIpv6AddressOnCreation": false,
+            "Ipv6CidrBlockAssociationSet": [],
+            "Tags": [
+                {
+                    "Key": "Project",
+                    "Value": "girotakt"
+                },
+                {
+                    "Key": "Name",
+                    "Value": "girotakt-poc-private-data-a"
+                },
+                {
+                    "Key": "CostCenter",
+                    "Value": "FreeTier-PoC"
+                },
+                {
+                    "Key": "ManagedBy",
+                    "Value": "Terraform"
+                },
+                {
+                    "Key": "Tier",
+                    "Value": "private-data"
+                },
+                {
+                    "Key": "Environment",
+                    "Value": "poc"
+                },
+                {
+                    "Key": "Compliance",
+                    "Value": "PCI-DSS-PoC"
+                }
+            ],
+            "SubnetArn": "arn:aws:ec2:eu-north-1:521831014238:subnet/subnet-019890cc6332c172f",
+            "EnableDns64": false,
+            "Ipv6Native": false,
+            "PrivateDnsNameOptionsOnLaunch": {
+                "HostnameType": "ip-name",
+                "EnableResourceNameDnsARecord": false,
+                "EnableResourceNameDnsAAAARecord": false
+            },
+            "BlockPublicAccessStates": {
+                "InternetGatewayBlockMode": "off"
+            },
+            "SubnetId": "subnet-019890cc6332c172f",
+            "State": "available",
+            "VpcId": "vpc-01e7161e860165364",
+            "CidrBlock": "10.0.21.0/24",
+            "AvailableIpAddressCount": 251,
+            "AvailabilityZone": "eu-north-1a",
+            "DefaultForAz": false,
+            "MapPublicIpOnLaunch": false
+        },
+        {
+            "AvailabilityZoneId": "eun1-az2",
+            "MapCustomerOwnedIpOnLaunch": false,
+            "OwnerId": "521831014238",
+            "AssignIpv6AddressOnCreation": false,
+            "Ipv6CidrBlockAssociationSet": [],
+            "Tags": [
+                {
+                    "Key": "ManagedBy",
+                    "Value": "Terraform"
+                },
+                {
+                    "Key": "Name",
+                    "Value": "girotakt-poc-private-data-b"
+                },
+                {
+                    "Key": "Project",
+                    "Value": "girotakt"
+                },
+                {
+                    "Key": "Tier",
+                    "Value": "private-data"
+                },
+                {
+                    "Key": "Environment",
+                    "Value": "poc"
+                },
+                {
+                    "Key": "Compliance",
+                    "Value": "PCI-DSS-PoC"
+                },
+                {
+                    "Key": "CostCenter",
+                    "Value": "FreeTier-PoC"
+                }
+            ],
+            "SubnetArn": "arn:aws:ec2:eu-north-1:521831014238:subnet/subnet-061f4cf51be62eae6",
+            "EnableDns64": false,
+            "Ipv6Native": false,
+            "PrivateDnsNameOptionsOnLaunch": {
+                "HostnameType": "ip-name",
+                "EnableResourceNameDnsARecord": false,
+                "EnableResourceNameDnsAAAARecord": false
+            },
+            "BlockPublicAccessStates": {
+                "InternetGatewayBlockMode": "off"
+            },
+            "SubnetId": "subnet-061f4cf51be62eae6",
+            "State": "available",
+            "VpcId": "vpc-01e7161e860165364",
+            "CidrBlock": "10.0.22.0/24",
+            "AvailableIpAddressCount": 251,
+            "AvailabilityZone": "eu-north-1b",
+            "DefaultForAz": false,
+            "MapPublicIpOnLaunch": false
+        },
+        {
+            "AvailabilityZoneId": "eun1-az1",
+            "MapCustomerOwnedIpOnLaunch": false,
+            "OwnerId": "521831014238",
+            "AssignIpv6AddressOnCreation": false,
+            "Ipv6CidrBlockAssociationSet": [],
+            "Tags": [
+                {
+                    "Key": "Tier",
+                    "Value": "private-app"
+                },
+                {
+                    "Key": "Name",
+                    "Value": "girotakt-poc-private-app-a"
+                },
+                {
+                    "Key": "ManagedBy",
+                    "Value": "Terraform"
+                },
+                {
+                    "Key": "Compliance",
+                    "Value": "PCI-DSS-PoC"
+                },
+                {
+                    "Key": "Environment",
+                    "Value": "poc"
+                },
+                {
+                    "Key": "Project",
+                    "Value": "girotakt"
+                },
+                {
+                    "Key": "CostCenter",
+                    "Value": "FreeTier-PoC"
+                }
+            ],
+            "SubnetArn": "arn:aws:ec2:eu-north-1:521831014238:subnet/subnet-07b515ae9f3a97945",
+            "EnableDns64": false,
+            "Ipv6Native": false,
+            "PrivateDnsNameOptionsOnLaunch": {
+                "HostnameType": "ip-name",
+                "EnableResourceNameDnsARecord": false,
+                "EnableResourceNameDnsAAAARecord": false
+            },
+            "BlockPublicAccessStates": {
+                "InternetGatewayBlockMode": "off"
+            },
+            "SubnetId": "subnet-07b515ae9f3a97945",
+            "State": "available",
+            "VpcId": "vpc-01e7161e860165364",
+            "CidrBlock": "10.0.11.0/24",
+            "AvailableIpAddressCount": 251,
+            "AvailabilityZone": "eu-north-1a",
+            "DefaultForAz": false,
+            "MapPublicIpOnLaunch": false
+        },
+        {
+            "AvailabilityZoneId": "eun1-az2",
+            "MapCustomerOwnedIpOnLaunch": false,
+            "OwnerId": "521831014238",
+            "AssignIpv6AddressOnCreation": false,
+            "Ipv6CidrBlockAssociationSet": [],
+            "Tags": [
+                {
+                    "Key": "ManagedBy",
+                    "Value": "Terraform"
+                },
+                {
+                    "Key": "Project",
+                    "Value": "girotakt"
+                },
+                {
+                    "Key": "Tier",
+                    "Value": "private-app"
+                },
+                {
+                    "Key": "Compliance",
+                    "Value": "PCI-DSS-PoC"
+                },
+                {
+                    "Key": "Name",
+                    "Value": "girotakt-poc-private-app-b"
+                },
+                {
+                    "Key": "Environment",
+                    "Value": "poc"
+                },
+                {
+                    "Key": "CostCenter",
+                    "Value": "FreeTier-PoC"
+                }
+            ],
+            "SubnetArn": "arn:aws:ec2:eu-north-1:521831014238:subnet/subnet-0bf489ce2d8687c25",
+            "EnableDns64": false,
+            "Ipv6Native": false,
+            "PrivateDnsNameOptionsOnLaunch": {
+                "HostnameType": "ip-name",
+                "EnableResourceNameDnsARecord": false,
+                "EnableResourceNameDnsAAAARecord": false
+            },
+            "BlockPublicAccessStates": {
+                "InternetGatewayBlockMode": "off"
+            },
+            "SubnetId": "subnet-0bf489ce2d8687c25",
+            "State": "available",
+            "VpcId": "vpc-01e7161e860165364",
+            "CidrBlock": "10.0.12.0/24",
+            "AvailableIpAddressCount": 251,
+            "AvailabilityZone": "eu-north-1b",
+            "DefaultForAz": false,
+            "MapPublicIpOnLaunch": false
+        },
+        {
+            "AvailabilityZoneId": "eun1-az2",
+            "MapCustomerOwnedIpOnLaunch": false,
+            "OwnerId": "521831014238",
+            "AssignIpv6AddressOnCreation": false,
+            "Ipv6CidrBlockAssociationSet": [],
+            "Tags": [
+                {
+                    "Key": "CostCenter",
+                    "Value": "FreeTier-PoC"
+                },
+                {
+                    "Key": "Tier",
+                    "Value": "public"
+                },
+                {
+                    "Key": "Project",
+                    "Value": "girotakt"
+                },
+                {
+                    "Key": "Name",
+                    "Value": "girotakt-poc-public-b"
+                },
+                {
+                    "Key": "ManagedBy",
+                    "Value": "Terraform"
+                },
+                {
+                    "Key": "Environment",
+                    "Value": "poc"
+                },
+                {
+                    "Key": "Compliance",
+                    "Value": "PCI-DSS-PoC"
+                }
+            ],
+            "SubnetArn": "arn:aws:ec2:eu-north-1:521831014238:subnet/subnet-0990d0b9ddfaee327",
+            "EnableDns64": false,
+            "Ipv6Native": false,
+            "PrivateDnsNameOptionsOnLaunch": {
+                "HostnameType": "ip-name",
+                "EnableResourceNameDnsARecord": false,
+                "EnableResourceNameDnsAAAARecord": false
+            },
+            "BlockPublicAccessStates": {
+                "InternetGatewayBlockMode": "off"
+            },
+            "SubnetId": "subnet-0990d0b9ddfaee327",
+            "State": "available",
+            "VpcId": "vpc-01e7161e860165364",
+            "CidrBlock": "10.0.2.0/24",
+            "AvailableIpAddressCount": 251,
+            "AvailabilityZone": "eu-north-1b",
+            "DefaultForAz": false,
+            "MapPublicIpOnLaunch": false
+        }
+    ]
+}

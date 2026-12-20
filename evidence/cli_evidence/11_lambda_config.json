@@ -1,0 +1,44 @@
+{
+    "FunctionName": "girotakt-poc-tx-processor",
+    "FunctionArn": "arn:aws:lambda:eu-north-1:521831014238:function:girotakt-poc-tx-processor",
+    "Runtime": "python3.12",
+    "Role": "arn:aws:iam::521831014238:role/girotakt-poc-lambda-tx-role",
+    "Handler": "transaction_processor.lambda_handler",
+    "CodeSize": 1350,
+    "Description": "GiroTakt PoC mock A2A transaction validator and encrypted S3 auditor",
+    "Timeout": 10,
+    "MemorySize": 128,
+    "LastModified": "2026-12-19T10:49:25.059+0000",
+    "CodeSha256": "jb2LEQ6gd9Ss5TCjnRt8Hzi0PqvsxiEkNcggpTQWLp8=",
+    "Version": "$LATEST",
+    "Environment": {
+        "Variables": {
+            "AUDIT_BUCKET": "girotakt-poc-audit-logs-521831014238"
+        }
+    },
+    "KMSKeyArn": "arn:aws:kms:eu-north-1:521831014238:key/79cfcd2c-1c4d-46cc-a1fb-eb0cdc090e4b",
+    "TracingConfig": {
+        "Mode": "PassThrough"
+    },
+    "RevisionId": "cb80050b-9a15-4326-9dfc-7ff7ec7c2c1b",
+    "State": "Active",
+    "LastUpdateStatus": "Successful",
+    "PackageType": "Zip",
+    "Architectures": [
+        "x86_64"
+    ],
+    "EphemeralStorage": {
+        "Size": 512
+    },
+    "SnapStart": {
+        "ApplyOn": "None",
+        "OptimizationStatus": "Off"
+    },
+    "RuntimeVersionConfig": {
+        "RuntimeVersionArn": "arn:aws:lambda:eu-north-1::runtime:c559a5e0257dabe85f1b7074e33b24bd98079da6b7f49a199748340fcba88509"
+    },
+    "LoggingConfig": {
+        "LogFormat": "Text",
+        "LogGroup": "/aws/lambda/girotakt-poc-tx-processor"
+    }
+}

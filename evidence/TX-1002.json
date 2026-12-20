@@ -1,0 +1,11 @@
+{
+  "tx_id": "TX-1002",
+  "timestamp_utc": "2026-12-19T10:50:34.489886+00:00",
+  "amount": "25000.00",
+  "currency": "EUR",
+  "sender_masked": "******************3000",
+  "receiver_masked": "***********************0189",
+  "risk_flag": "REVIEW",
+  "status": "FLAGGED_FOR_REVIEW",
+  "request_id": "1b2cf2f9-afed-41fd-9a06-53cc1d35da6f"
+}

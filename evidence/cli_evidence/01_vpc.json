@@ -1,0 +1,51 @@
+{
+    "Vpcs": [
+        {
+            "OwnerId": "521831014238",
+            "InstanceTenancy": "default",
+            "CidrBlockAssociationSet": [
+                {
+                    "AssociationId": "vpc-cidr-assoc-01a4f4f8179d1cb4e",
+                    "CidrBlock": "10.0.0.0/16",
+                    "CidrBlockState": {
+                        "State": "associated"
+                    }
+                }
+            ],
+            "IsDefault": false,
+            "Tags": [
+                {
+                    "Key": "Compliance",
+                    "Value": "PCI-DSS-PoC"
+                },
+                {
+                    "Key": "ManagedBy",
+                    "Value": "Terraform"
+                },
+                {
+                    "Key": "Name",
+                    "Value": "girotakt-poc-vpc"
+                },
+                {
+                    "Key": "Environment",
+                    "Value": "poc"
+                },
+                {
+                    "Key": "CostCenter",
+                    "Value": "FreeTier-PoC"
+                },
+                {
+                    "Key": "Project",
+                    "Value": "girotakt"
+                }
+            ],
+            "BlockPublicAccessStates": {
+                "InternetGatewayBlockMode": "off"
+            },
+            "VpcId": "vpc-01e7161e860165364",
+            "State": "available",
+            "CidrBlock": "10.0.0.0/16",
+            "DhcpOptionsId": "dopt-03d86905f2a82f213"
+        }
+    ]
+}

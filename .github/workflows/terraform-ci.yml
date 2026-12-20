@@ -1,0 +1,47 @@
+﻿name: Terraform Quality & Security CI
+
+on:
+  push:
+    branches: ["main"]
+    paths:
+      - "GiroTakt_Project/terraform/**"
+  pull_request:
+    paths:
+      - "GiroTakt_Project/terraform/**"
+
+permissions:
+  contents: read
+
+jobs:
+  terraform-checks:
+    name: Format, Validate & Security Scan
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: GiroTakt_Project/terraform
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Terraform
+        uses: hashicorp/setup-terraform@v3
+        with:
+          terraform_version: "1.9.8"
+
+      - name: Terraform Format Check
+        run: terraform fmt -check -recursive
+
+      - name: Terraform Init (no backend)
+        run: terraform init -backend=false
+
+      - name: Terraform Validate
+        run: terraform validate
+
+      - name: Checkov IaC Security Scan
+        uses: bridgecrewio/checkov-action@v12
+        with:
+          directory: GiroTakt_Project/terraform
+          framework: terraform
+          soft_fail: true
+          compact: true

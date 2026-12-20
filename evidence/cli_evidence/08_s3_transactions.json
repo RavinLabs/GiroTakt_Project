@@ -1,0 +1,28 @@
+{
+    "Contents": [
+        {
+            "Key": "transactions/TX-1001.json",
+            "LastModified": "2026-12-19T10:50:33+00:00",
+            "ETag": "\"6be44cf4790d5ba6b007c6986fe84e00\"",
+            "ChecksumAlgorithm": [
+                "CRC32"
+            ],
+            "ChecksumType": "FULL_OBJECT",
+            "Size": 316,
+            "StorageClass": "STANDARD"
+        },
+        {
+            "Key": "transactions/TX-1002.json",
+            "LastModified": "2026-12-19T10:50:35+00:00",
+            "ETag": "\"6c7034dd13083fa195effde8ec0ba24d\"",
+            "ChecksumAlgorithm": [
+                "CRC32"
+            ],
+            "ChecksumType": "FULL_OBJECT",
+            "Size": 336,
+            "StorageClass": "STANDARD"
+        }
+    ],
+    "RequestCharged": null,
+    "Prefix": "transactions/"
+}

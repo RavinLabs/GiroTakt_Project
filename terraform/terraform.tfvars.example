@@ -1,0 +1,14 @@
+# Copy this file to terraform.tfvars and replace with your own email address.
+# Never commit terraform.tfvars with real personal secrets to a public repo!
+
+aws_region       = "eu-central-1"
+project_name     = "GiroTakt"
+environment      = "poc"
+alert_email      = "your-email@example.com"
+budget_limit_usd = "1.0"
+
+# Paid / Trial toggles — keep false for strict Free Tier baseline
+enable_nat_gateway = false
+enable_guardduty   = false
+enable_macie       = false
+enable_compute_ec2 = false

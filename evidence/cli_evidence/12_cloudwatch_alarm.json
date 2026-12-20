@@ -1,0 +1,37 @@
+{
+    "MetricAlarms": [
+        {
+            "AlarmName": "girotakt-poc-lambda-tx-errors",
+            "AlarmArn": "arn:aws:cloudwatch:eu-north-1:521831014238:alarm:girotakt-poc-lambda-tx-errors",
+            "AlarmDescription": "Alert when transaction processor Lambda records any error",
+            "AlarmConfigurationUpdatedTimestamp": "2026-12-19T11:49:31.510000+01:00",
+            "ActionsEnabled": true,
+            "OKActions": [],
+            "AlarmActions": [
+                "arn:aws:sns:eu-north-1:521831014238:girotakt-poc-security-cost-alerts"
+            ],
+            "InsufficientDataActions": [],
+            "StateValue": "OK",
+            "StateReason": "Threshold Crossed: no datapoints were received for 1 period and 1 missing datapoint was treated as [NonBreaching].",
+            "StateReasonData": "{\"version\":\"1.0\",\"queryDate\":\"2026-12-19T10:50:52.718+0000\",\"statistic\":\"Sum\",\"period\":60,\"recentDatapoints\":[],\"threshold\":1.0,\"evaluatedDatapoints\":[{\"timestamp\":\"2026-12-19T10:49:00.000+0000\"}]}",
+            "StateUpdatedTimestamp": "2026-12-19T11:50:52.719000+01:00",
+            "MetricName": "Errors",
+            "Namespace": "AWS/Lambda",
+            "Statistic": "Sum",
+            "Dimensions": [
+                {
+                    "Name": "FunctionName",
+                    "Value": "girotakt-poc-tx-processor"
+                }
+            ],
+            "Period": 60,
+            "EvaluationPeriods": 1,
+            "Threshold": 1.0,
+            "ComparisonOperator": "GreaterThanOrEqualToThreshold",
+            "TreatMissingData": "notBreaching",
+            "StateTransitionedTimestamp": "2026-12-19T11:50:52.719000+01:00"
+        }
+    ],
+    "CompositeAlarms": [],
+    "LogAlarms": []
+}

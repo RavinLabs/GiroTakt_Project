@@ -1,0 +1,6 @@
+{
+    "KeyRotationEnabled": true,
+    "KeyId": "arn:aws:kms:eu-north-1:521831014238:key/79cfcd2c-1c4d-46cc-a1fb-eb0cdc090e4b",
+    "RotationPeriodInDays": 365,
+    "NextRotationDate": "2027-12-19T11:48:52.716000+01:00"
+}

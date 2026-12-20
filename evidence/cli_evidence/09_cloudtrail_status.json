@@ -1,0 +1,12 @@
+{
+    "IsLogging": true,
+    "LatestDeliveryTime": "2026-12-19T12:01:19.400000+01:00",
+    "StartLoggingTime": "2026-12-19T11:49:24.603000+01:00",
+    "LatestDigestDeliveryTime": "2026-12-19T11:52:36.727000+01:00",
+    "LatestDeliveryAttemptTime": "2026-12-19T11:01:19Z",
+    "LatestNotificationAttemptTime": "",
+    "LatestNotificationAttemptSucceeded": "",
+    "LatestDeliveryAttemptSucceeded": "2026-12-19T11:01:19Z",
+    "TimeLoggingStarted": "2026-12-19T10:49:24Z",
+    "TimeLoggingStopped": ""
+}

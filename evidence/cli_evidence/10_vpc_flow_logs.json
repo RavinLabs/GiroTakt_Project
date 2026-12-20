@@ -1,0 +1,40 @@
+{
+    "FlowLogs": [
+        {
+            "CreationTime": "2026-12-19T10:49:24.925000+00:00",
+            "DeliverLogsPermissionArn": "arn:aws:iam::521831014238:role/girotakt-poc-flow-logs-role",
+            "DeliverLogsStatus": "SUCCESS",
+            "FlowLogId": "fl-0e3bd55f70a1ab474",
+            "FlowLogStatus": "ACTIVE",
+            "LogGroupName": "/aws/vpc/girotakt-poc-flow-logs",
+            "ResourceId": "vpc-01e7161e860165364",
+            "TrafficType": "ALL",
+            "LogDestinationType": "cloud-watch-logs",
+            "LogDestination": "arn:aws:logs:eu-north-1:521831014238:log-group:/aws/vpc/girotakt-poc-flow-logs",
+            "LogFormat": "${version} ${account-id} ${interface-id} ${srcaddr} ${dstaddr} ${srcport} ${dstport} ${protocol} ${packets} ${bytes} ${start} ${end} ${action} ${log-status}",
+            "Tags": [
+                {
+                    "Key": "Project",
+                    "Value": "girotakt"
+                },
+                {
+                    "Key": "Environment",
+                    "Value": "poc"
+                },
+                {
+                    "Key": "ManagedBy",
+                    "Value": "Terraform"
+                },
+                {
+                    "Key": "Compliance",
+                    "Value": "PCI-DSS-PoC"
+                },
+                {
+                    "Key": "CostCenter",
+                    "Value": "FreeTier-PoC"
+                }
+            ],
+            "MaxAggregationInterval": 600
+        }
+    ]
+}
