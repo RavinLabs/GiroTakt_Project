@@ -1,4 +1,4 @@
-# Task 2 — Step-by-Step PoC Deployment Guide & Screenshot Checklist
+﻿# Task 2 — Step-by-Step PoC Deployment Guide & Screenshot Checklist
 
 Follow these steps in order to deploy **GiroTakt GmbH's** Free-Tier PoC cleanly, collect every screenshot needed for your IU report, and stay strictly under the **\$1 budget**.
 
@@ -96,6 +96,14 @@ To earn top marks for **Creativity (15%)** and **Security (25%)**:
 
 ### Empirical Lambda Smoke-Test Performance
 ![Empirical Lambda Performance](figures/fig6_lambda_performance.png)
+
+```mermaid
+xychart-beta
+    title "Measured AWS Lambda Execution Duration (ms) - GiroTakt PoC"
+    x-axis ["Test 1: Cold Start (TX-1001)", "Test 2: Warm S3 Write (TX-1002)", "Test 3: Reject 400 (TX-1003)"]
+    y-axis "Duration (ms)" 0 --> 620
+    bar [567.99, 54.44, 1.43]
+```
 
 ### Networking & Firewall
 | Live VPC Resource Map (3 Tiers, 2 AZs) | Security Groups Inventory |

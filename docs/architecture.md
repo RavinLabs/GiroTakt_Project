@@ -1,4 +1,4 @@
-# Task 2 — Architecture, C4 Diagrams, CAF & Well-Architected Design
+﻿# Task 2 — Architecture, C4 Diagrams, CAF & Well-Architected Design
 
 > **Project:** GiroTakt GmbH — Secure Financial Transaction Platform  
 > **Region:** `eu-north-1` (Stockholm, Sweden — EU GDPR data residency + 100% renewable energy)
@@ -9,7 +9,33 @@
 
 ![Transaction Flow](figures/fig1_transaction_flow.png)
 
+```mermaid
+flowchart LR
+    C["Merchant / User\n(TLS 1.3 HTTPS)"] --> E["Edge Layer\nRoute 53 + Shield + WAF\n[Target]"]
+    E --> A["Compute Layer\nLambda / Auto-Scaled API\n(Validation & IBAN Masking)"]
+    A --> D["Encrypted Audit & Data\nS3 (SSE-KMS, Versioned)\n+ DynamoDB / RDS [Target]"]
+    A --> M["Monitoring & Audit Plane\nCloudTrail + Flow Logs +\nCloudWatch + Alarm + SNS"]
+    M --> ML["ML Threat / Fraud Layer\nGuardDuty / Macie [SCP-Flagged]\nFraud Detector [Phase 2]"]
+```
+
 ![Shared Responsibility Model](figures/fig2_shared_responsibility.png)
+
+```mermaid
+flowchart TB
+    subgraph Cust["GiroTakt GmbH - Security IN the Cloud"]
+        C1["Synthetic/Customer Data, IBAN Masking & Retention"]
+        C2["IAM Users, MFA, Least-Privilege Roles & SCP Design"]
+        C3["KMS CMK Policies, Rotation & TLS Enforcement"]
+        C4["VPC Subnets, Security Groups, Flow Logs & CloudTrail"]
+        C5["Lambda Python Code, Dependency Hygiene & IaC CI/CD"]
+    end
+    subgraph AWS["AWS - Security OF the Cloud"]
+        A1["Global Regions, AZ Power/Cooling & Physical Access"]
+        A2["Compute/Storage/Database Hardware & Hypervisors"]
+        A3["Managed Control Planes (Lambda Firecracker, S3, KMS HSM)"]
+    end
+    Cust -->|"Built on top of"| AWS
+```
 
 ![12-Week Delivery Gantt Chart](figures/fig3_gantt_12weeks.png)
 
